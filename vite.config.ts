@@ -16,7 +16,7 @@ export default defineConfig(() => {
       hmr: process.env.DISABLE_HMR !== 'true',
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
       proxy: {
-        '/api': { target: 'https://split-app-eyzu.onrender.com', changeOrigin: true },
+        '/api': { target: 'https://split-easy-be.onrender.com', changeOrigin: true },
       },
     },
   };

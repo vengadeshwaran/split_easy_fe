@@ -1,0 +1,6 @@
+{
+  "name": "SplitEasy",
+  "description": "An expense sharing and split-manager application to track group expenses and individual debts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
